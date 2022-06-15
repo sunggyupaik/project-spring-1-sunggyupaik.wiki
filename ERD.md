@@ -34,5 +34,5 @@ ITEM_OPTION : 상품 옵션
 ---  
 
 INTERVIEW : 인터뷰  
-ROLE : 역할   
+ROLE : 인증 권한  
 EMAIL_AUTHENTICATION : 이메일 인증번호  
