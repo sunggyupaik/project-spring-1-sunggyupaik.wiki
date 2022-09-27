@@ -22,8 +22,8 @@
 - [Jenkins로 배포 환경 만들기](https://escapefromcoding.tistory.com/695)  
 - [jenkins build시, slack 알람 연동하기](https://escapefromcoding.tistory.com/680)
 
-#### 8. nginx를 이용한 무중단 배포
-[nginx를 이용한 무중단 배포](https://escapefromcoding.tistory.com/597)
+#### 8. nginx를 이용한 로드밸런싱 및 무중단 배포
+[nginx를 이용한 로드밸런싱 및 무중단 배포](https://escapefromcoding.tistory.com/597)
 
 #### TDD를 통해 안전한 코드 및 작은 단위로 메서드 만들기(테스트 코드 약 160개)
 
