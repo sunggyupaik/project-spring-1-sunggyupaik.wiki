@@ -14,6 +14,7 @@
 [Mysql Replication 구성하기](https://escapefromcoding.tistory.com/710)
 
 #### 5. 페이징에서 JPA N + 1 문제 개선
+[페이징에서 JPA N + 1 문제 개선](https://escapefromcoding.tistory.com/761)
 
 #### 6. Redis를 cache로 조회 성능 개선하기
 [Redis를 cache로 조회 성능 개선하기](https://escapefromcoding.tistory.com/703)  
