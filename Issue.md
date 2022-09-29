@@ -17,8 +17,8 @@
 [페이징에서 JPA N + 1 문제 개선](https://escapefromcoding.tistory.com/761)
 
 #### 6. Redis를 cache로 조회 성능 개선하기
-[Redis vs Memcached 무엇을 사용할까?](https://escapefromcoding.tistory.com/704)
-[Redis를 cache로 조회 성능 개선하기](https://escapefromcoding.tistory.com/703) 
+- [Redis vs Memcached 무엇을 사용할까?](https://escapefromcoding.tistory.com/704)
+- [Redis를 cache로 조회 성능 개선하기](https://escapefromcoding.tistory.com/703) 
 
 #### 7. cache eviction 정책 설정하기
 [Redis eviction 정책은 무엇을 사용해야 할까?](https://escapefromcoding.tistory.com/762) 
