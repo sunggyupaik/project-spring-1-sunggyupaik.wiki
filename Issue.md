@@ -17,13 +17,16 @@
 [페이징에서 JPA N + 1 문제 개선](https://escapefromcoding.tistory.com/761)
 
 #### 6. Redis를 cache로 조회 성능 개선하기
-[Redis를 cache로 조회 성능 개선하기](https://escapefromcoding.tistory.com/703)  
+[Redis를 cache로 조회 성능 개선하기](https://escapefromcoding.tistory.com/703) 
 
-#### 7. Jenkins를 이용하여 CI/CD 구축
+#### 7. cache eviction 정책 설정하기
+[Redis eviction 정책은 무엇을 사용해야 할까?](https://escapefromcoding.tistory.com/762) 
+
+#### 8. Jenkins를 이용하여 CI/CD 구축
 - [Jenkins로 배포 환경 만들기](https://escapefromcoding.tistory.com/695)  
 - [jenkins build시, slack 알람 연동하기](https://escapefromcoding.tistory.com/680)
 
-#### 8. nginx를 이용한 로드밸런싱 및 무중단 배포
+#### 9. nginx를 이용한 로드밸런싱 및 무중단 배포
 [nginx를 이용한 로드밸런싱 및 무중단 배포](https://escapefromcoding.tistory.com/597)
 
 #### TDD를 통해 안전한 코드 및 작은 단위로 메서드 만들기(테스트 코드 약 160개)
