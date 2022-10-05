@@ -14,5 +14,5 @@
 ## Infrastructure
 `JpaxxRepository` - Spring Data Jpa를 활용해 DB 접근  
 `xxxRepositoryCustom` - Spring Data Jpa가 제공하지 않은 새로운 질의 정의  
-`JpaxxxRepositoryImpl` - xxxRepositoryCustom를 구현
+`JpaxxxRepositoryImpl` - `xxxRepositoryCustom`를 구현
 #  
